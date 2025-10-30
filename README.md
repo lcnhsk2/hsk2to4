@@ -1,2 +1,2 @@
-# hs2to4
+# hsk2to4
 LCN HSK2 TO 4
